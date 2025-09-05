@@ -1,0 +1,6 @@
+@csharp_refresh_project_HostAddress = http://localhost:5047
+
+GET {{csharp_refresh_project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
